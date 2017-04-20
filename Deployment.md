@@ -12,6 +12,13 @@
 
 3. [Install Docker Compose](https://docs.docker.com/compose/install/)
 
+4. Build and run containers
+
+   ```
+   docker-compose build
+   docker-compose up -d
+   ```
+
 4. Create data structure for django
 
     ```
